@@ -35,6 +35,11 @@
 .black {
   background-color: rgb(75, 75, 75);
 }
+
 .white {
   background-color: white;
+}
+
+.selected {
+  background-color: rgb(36, 60, 166);
 }
